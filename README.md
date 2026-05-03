@@ -94,7 +94,7 @@ Deployed using **Streamlit Community Cloud**
 👉 Add your live link here:
 
 ```
-https://your-app-name.streamlit.app
+[(https://mohammadata-biet7522-inventory-analysis-app-3h6gnr.streamlit.app/)]
 ```
 
 ---
